@@ -5,6 +5,135 @@
 	(uuid "b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a")
 	(paper "B")
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x01"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x01"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x01_1_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
@@ -6952,6 +7081,10 @@
 		(uuid "7de8066a-0e58-46c6-9f97-ce469ebb45e9")
 	)
 	(no_connect
+		(at 351.79 138.43)
+		(uuid "83dfa267-dfaf-4cbf-b379-c1ec15df0dd8")
+	)
+	(no_connect
 		(at 381 66.04)
 		(uuid "90e551d8-a6a4-4950-a60e-3cc359fd36f1")
 	)
@@ -6966,6 +7099,10 @@
 	(no_connect
 		(at 379.73 151.13)
 		(uuid "c1a18b11-cb39-4003-99f1-868a39f2e086")
+	)
+	(no_connect
+		(at 351.79 147.32)
+		(uuid "df61730d-c523-47fb-8219-aef7ee4e6a94")
 	)
 	(no_connect
 		(at 29.21 139.7)
@@ -7203,7 +7340,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 143.51) (xy 360.68 143.51)
+			(xy 307.34 138.43) (xy 321.31 138.43)
 		)
 		(stroke
 			(width 0)
@@ -7503,7 +7640,7 @@
 	)
 	(wire
 		(pts
-			(xy 346.71 147.32) (xy 351.79 147.32)
+			(xy 307.34 142.24) (xy 312.42 142.24)
 		)
 		(stroke
 			(width 0)
@@ -8733,7 +8870,7 @@
 	)
 	(wire
 		(pts
-			(xy 351.79 137.16) (xy 351.79 139.7)
+			(xy 312.42 132.08) (xy 312.42 134.62)
 		)
 		(stroke
 			(width 0)
@@ -9133,7 +9270,7 @@
 	)
 	(wire
 		(pts
-			(xy 351.79 139.7) (xy 346.71 139.7)
+			(xy 312.42 134.62) (xy 307.34 134.62)
 		)
 		(stroke
 			(width 0)
@@ -9723,7 +9860,7 @@
 	)
 	(wire
 		(pts
-			(xy 351.79 147.32) (xy 351.79 149.86)
+			(xy 312.42 142.24) (xy 312.42 144.78)
 		)
 		(stroke
 			(width 0)
@@ -10542,7 +10679,7 @@
 		(uuid "bca0bacc-2eb3-49ed-ac2b-50b20d200cca")
 	)
 	(label "PWM_TURBINA"
-		(at 360.68 143.51 180)
+		(at 321.31 138.43 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10909,83 +11046,6 @@
 			(project "SeguidorCazador"
 				(path "/b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a"
 					(reference "#PWR011")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LineFllw:slots")
-		(at 397.51 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0a1fc2cd-3a7e-40a4-a7fe-6be1db4fcb10")
-		(property "Reference" "Z4"
-			(at 397.51 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 397.51 148.59 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LineFllw:Slots"
-			(at 397.51 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 397.51 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0e10af2-b92d-45e0-a425-52a38645a89a")
-		)
-		(instances
-			(project "SeguidorCazador"
-				(path "/b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a"
-					(reference "Z4")
 					(unit 1)
 				)
 			)
@@ -11803,7 +11863,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 351.79 149.86 0)
+		(at 312.42 144.78 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11814,7 +11874,7 @@
 		(fields_autoplaced yes)
 		(uuid "2133da2e-ea9b-4ac2-bd94-ad7e06e7a2b5")
 		(property "Reference" "#PWR049"
-			(at 351.79 156.21 0)
+			(at 312.42 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11825,7 +11885,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 351.79 154.94 0)
+			(at 312.42 149.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11835,7 +11895,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 351.79 149.86 0)
+			(at 312.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11846,7 +11906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 149.86 0)
+			(at 312.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11857,7 +11917,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 351.79 149.86 0)
+			(at 312.42 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14076,7 +14136,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 351.79 137.16 0)
+		(at 312.42 132.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14087,7 +14147,7 @@
 		(fields_autoplaced yes)
 		(uuid "4f0afae9-17e3-4744-868c-dafe2f38c05e")
 		(property "Reference" "#PWR048"
-			(at 351.79 140.97 0)
+			(at 312.42 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14098,7 +14158,7 @@
 			)
 		)
 		(property "Value" "VCC"
-			(at 351.79 132.08 0)
+			(at 312.42 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14108,7 +14168,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 351.79 137.16 0)
+			(at 312.42 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14119,7 +14179,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 351.79 137.16 0)
+			(at 312.42 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14130,7 +14190,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"VCC\""
-			(at 351.79 137.16 0)
+			(at 312.42 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15422,83 +15482,6 @@
 			(project "SeguidorCazador"
 				(path "/b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a"
 					(reference "#PWR044")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LineFllw:slots")
-		(at 397.51 142.24 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6365c33e-01e8-4749-bcff-f600fc9d816c")
-		(property "Reference" "Z3"
-			(at 397.51 137.16 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" ""
-			(at 397.51 142.24 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "LineFllw:Slots"
-			(at 397.51 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 397.51 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 397.51 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6342ce2a-f8c9-4659-9b09-81bf06b19216")
-		)
-		(instances
-			(project "SeguidorCazador"
-				(path "/b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a"
-					(reference "Z3")
 					(unit 1)
 				)
 			)
@@ -17699,6 +17682,83 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 346.71 147.32 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8d358331-3c7f-42d9-bd4c-4ab85fce5ad8")
+		(property "Reference" "J6"
+			(at 346.71 140.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 346.71 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LineFllw:MotorIz"
+			(at 346.71 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 346.71 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1c734bec-75ba-4b1b-9650-c997d271f307")
+		)
+		(instances
+			(project "SeguidorCazador"
+				(path "/b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 134.62 213.36 0)
 		(unit 1)
@@ -17848,6 +17908,83 @@
 			(project "SeguidorCazador"
 				(path "/b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a"
 					(reference "#PWR039")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 346.71 138.43 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90bf08f7-4b54-4ed6-83f6-608a0df33814")
+		(property "Reference" "J5"
+			(at 346.71 132.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 346.71 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LineFllw:MotorD"
+			(at 346.71 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 346.71 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 346.71 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb32f964-bd97-4704-9bfe-8da70222f55f")
+		)
+		(instances
+			(project "SeguidorCazador"
+				(path "/b2fc4dbd-2c5a-4a79-a87d-e4a53e05b01a"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -20057,7 +20194,7 @@
 	)
 	(symbol
 		(lib_id "LineFllw:ESC_BLHELI")
-		(at 336.55 143.51 0)
+		(at 297.18 138.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20068,7 +20205,7 @@
 		(fields_autoplaced yes)
 		(uuid "c6f45ea3-4c29-42f5-9507-06794b04c3b9")
 		(property "Reference" "U4"
-			(at 336.55 133.35 0)
+			(at 297.18 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20078,7 +20215,7 @@
 			)
 		)
 		(property "Value" "BLHeli_S"
-			(at 336.55 135.89 0)
+			(at 297.18 130.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20088,7 +20225,7 @@
 			)
 		)
 		(property "Footprint" "LineFllw:BLHeli_S ESC"
-			(at 336.55 143.51 0)
+			(at 297.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20099,7 +20236,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 336.55 143.51 0)
+			(at 297.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20110,7 +20247,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 336.55 143.51 0)
+			(at 297.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
