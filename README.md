@@ -14,6 +14,7 @@ Robot seguidor de línea con turbina de succión (EDF), dos motores DC con reduc
   - [Fabricación](#fabricación)
 - [3D](#3d)
 - [Código](#código)
+- [Licencia](#licencia)
 
 ## Estructura del repositorio
 
@@ -159,3 +160,15 @@ El soporte se fija a la placa principal con tres tornillos alrededor del hueco d
 Las pruebas (`Code/Pruebas/`) se hacen con una placa NUCLEO-F446RE, no con el STM32G431K8 de la placa principal.
 
 <!-- Pendiente -->
+
+## Licencia
+
+Copyright © 2026 vxksnz.
+
+El diseño de hardware (`PCB/` y `3D/`) se publica bajo la licencia **CERN Open Hardware Licence Version 2 – Strongly Reciprocal** (`CERN-OHL-S-2.0`). El texto completo está en [LICENSE](LICENSE).
+
+Puedes usar, modificar, fabricar y vender el diseño. Si distribuyes versiones modificadas o placas fabricadas, debes conservar los avisos y ofrecer el diseño completo bajo la misma licencia. Se entrega sin garantía.
+
+La licencia no cubre el código (`Code/`) ni los modelos, bibliotecas y logotipos de terceros, que conservan sus propias condiciones.
+
+Fuente del diseño: <https://github.com/vxksnz/SeguidorLinea_HyperTwo>
