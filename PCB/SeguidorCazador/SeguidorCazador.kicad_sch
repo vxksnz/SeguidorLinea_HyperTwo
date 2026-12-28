@@ -20468,7 +20468,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "10nF"
 			(at 137.16 210.8262 0)
 			(show_name no)
 			(do_not_autoplace no)
