@@ -163,12 +163,25 @@ Las pruebas (`Code/Pruebas/`) se hacen con una placa NUCLEO-F446RE, no con el ST
 
 ## Licencia
 
-Copyright © 2026 vxksnz.
+Copyright © 2026 vxksnz. El hardware y el código tienen licencias distintas:
 
-El diseño de hardware (`PCB/` y `3D/`) se publica bajo la licencia **CERN Open Hardware Licence Version 2 – Strongly Reciprocal** (`CERN-OHL-S-2.0`). El texto completo está en [LICENSE](LICENSE).
+| Parte | Licencia | Texto completo |
+|---|---|---|
+| Hardware (`PCB/` y `3D/`) | `CERN-OHL-S-2.0` | [LICENSE](LICENSE) |
+| Código (`Code/`) | `GPL-3.0-only` | [Code/LICENSE](Code/LICENSE) |
+
+### Hardware
+
+El diseño de hardware (`PCB/` y `3D/`) se publica bajo la licencia **CERN Open Hardware Licence Version 2 – Strongly Reciprocal** (`CERN-OHL-S-2.0`).
 
 Puedes usar, modificar, fabricar y vender el diseño. Si distribuyes versiones modificadas o placas fabricadas, debes conservar los avisos y ofrecer el diseño completo bajo la misma licencia. Se entrega sin garantía.
 
-La licencia no cubre el código (`Code/`) ni los modelos, bibliotecas y logotipos de terceros, que conservan sus propias condiciones.
-
 Fuente del diseño: <https://github.com/vxksnz/SeguidorLinea_HyperTwo>
+
+### Código
+
+El código propio de `Code/` se publica bajo la **GNU General Public License v3.0**. Puedes usarlo, modificarlo y venderlo; si lo distribuyes, modificado o no, debes ofrecer el código fuente bajo la misma licencia. Se entrega sin garantía.
+
+### Material de terceros
+
+Estas licencias no cubren los modelos, bibliotecas y logotipos de terceros, que conservan sus propias condiciones. Esto incluye las bibliotecas HAL y CMSIS (carpetas `Drivers/`) y los archivos generados por STM32CubeMX, que mantienen los avisos de STMicroelectronics y Arm.
